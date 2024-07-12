@@ -26,7 +26,7 @@ Converts the syntax of the Test.ps1 file to Pester 6 syntax.
 
 ### EXAMPLE 2
 ```
-Get-ChildItem -Path "C:\Scripts" -Recurse -Filter "*.ps1" | Convert-PesterSyntax
+Get-ChildItem -Path "C:\Scripts" -Recurse -Filter "*.ps1" | Convert-PesterSyntax -Pester6
 ```
 
 Converts the syntax of all PowerShell files in the C:\Scripts directory and
