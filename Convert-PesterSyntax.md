@@ -7,7 +7,8 @@ Converts the syntax of a file to the syntax of a newer Pester version.
 
 ```
 Convert-PesterSyntax -Path <String[]> [-Pester6] [-UseNamedParameters] [-UsePositionalParameters] [-Force]
- [-PassThru] [-WhatIf] [-Confirm] [<CommonParameters>]
+ [-PassThru] [-OutputPath <String>] [-WhatIf] [-Confirm]
+ [<CommonParameters>]
 ```
 
 ## DESCRIPTION
@@ -30,7 +31,15 @@ Get-ChildItem -Path "C:\Scripts" -Recurse -Filter "*.ps1" | Convert-PesterSyntax
 ```
 
 Converts the syntax of all PowerShell files in the C:\Scripts directory and
-its subdirectories to the default (newest) Pester syntax.
+its subdirectories to Pester 6 syntax.
+
+### EXAMPLE 3
+```
+Convert-PesterSyntax -Path (Get-ChildItem -Path "C:\Scripts" -Recurse -Filter "*.ps1") -Pester6
+```
+
+Converts the syntax of all PowerShell files in the C:\Scripts directory and
+its subdirectories to Pester 6 syntax.
 
 ## PARAMETERS
 
@@ -45,6 +54,23 @@ Aliases:
 Required: False
 Position: Named
 Default value: False
+Accept pipeline input: False
+Accept wildcard characters: False
+```
+
+### -OutputPath
+Specifies the path to save the converted file(s).
+If this parameter is
+not specified, the original file(s) will be overwritten.
+
+```yaml
+Type: String
+Parameter Sets: (All)
+Aliases:
+
+Required: False
+Position: Named
+Default value: None
 Accept pipeline input: False
 Accept wildcard characters: False
 ```
