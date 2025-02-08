@@ -1,6 +1,6 @@
 # Welcome to the PesterConverter wiki
 
-<sup>*PesterConverter v0.2.0-preview0011*</sup>
+<sup>*PesterConverter v0.2.0-preview0012*</sup>
 
 Here you will find all the information you need to make use of the PesterConverter.
 
