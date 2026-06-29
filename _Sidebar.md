@@ -6,4 +6,4 @@
 
 ### Commands
 
-- [Convert-PesterSyntax](Convert-PesterSyntax)
+- [Convert-PesterSyntax](Convert‑PesterSyntax)
