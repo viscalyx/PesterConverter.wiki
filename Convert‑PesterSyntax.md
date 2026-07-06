@@ -10,9 +10,8 @@ Convert-PesterSyntax -Path <String[]> [-Pester6] [-UseNamedParameters] [-UsePosi
 ```
 
 ## DESCRIPTION
-The Convert-PesterSyntax command is used to convert the syntax of a file to
-the syntax of a newer Pester version..
-It supports converting to Pester 6 format.
+The Convert-PesterSyntax command converts the syntax of a file to the syntax
+of a newer Pester version.
 
 ## EXAMPLES
 
@@ -42,7 +41,7 @@ its subdirectories to Pester 6 syntax.
 ## PARAMETERS
 
 ### -Force
-Specifies that the file should be created without any confirmation.
+Specifies that the file should be converted without any confirmation.
 
 ```yaml
 Type: SwitchParameter
@@ -79,7 +78,7 @@ This parameter is most
 useful when passing in a single file to convert.
 If multiple files are
 passed in, the script of all the files will be returned as an array.
-If PassThru is specified, no file will not be modified.
+If PassThru is specified, no file will be modified.
 
 ```yaml
 Type: SwitchParameter
@@ -197,6 +196,8 @@ This cmdlet supports the common parameters: -Debug, -ErrorAction, -ErrorVariable
 ## OUTPUTS
 
 ## NOTES
+The supported conversion paths:
+- Pester 5 to Pester 6 - See https://github.com/viscalyx/PesterConverter/wiki/Pester_v5_Conversion for more information.
 
 ## RELATED LINKS
 
